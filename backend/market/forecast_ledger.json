@@ -1,0 +1,184 @@
+{
+ "forecasts": [
+  {
+   "code": "A01",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A02",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A03",
+   "metric": "beat_index_4w",
+   "p": 0.55,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A04",
+   "metric": "beat_index_4w",
+   "p": 0.45,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A05",
+   "metric": "beat_index_4w",
+   "p": 0.55,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A06",
+   "metric": "beat_index_4w",
+   "p": 0.45,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A07",
+   "metric": "beat_index_4w",
+   "p": 0.65,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A08",
+   "metric": "beat_index_4w",
+   "p": 0.52,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A09",
+   "metric": "beat_index_4w",
+   "p": 0.42,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A10",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A11",
+   "metric": "beat_index_4w",
+   "p": 0.58,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A12",
+   "metric": "beat_index_4w",
+   "p": 0.35,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A01",
+   "metric": "beat_index_4w",
+   "p": 0.502,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A02",
+   "metric": "beat_index_4w",
+   "p": 0.706,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A03",
+   "metric": "beat_index_4w",
+   "p": 0.488,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A04",
+   "metric": "beat_index_4w",
+   "p": 0.525,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A05",
+   "metric": "beat_index_4w",
+   "p": 0.544,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A06",
+   "metric": "beat_index_4w",
+   "p": 0.58,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A07",
+   "metric": "beat_index_4w",
+   "p": 0.695,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A08",
+   "metric": "beat_index_4w",
+   "p": 0.44,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A09",
+   "metric": "beat_index_4w",
+   "p": 0.437,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A10",
+   "metric": "beat_index_4w",
+   "p": 0.598,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A11",
+   "metric": "beat_index_4w",
+   "p": 0.733,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  },
+  {
+   "code": "A12",
+   "metric": "beat_index_4w",
+   "p": 0.506,
+   "run_id": "32ee30b6503945d68aa9787fe9df6745",
+   "committed_at": "2026-12-28T10:50:11.051684+00:00",
+   "as_of_week": 44,
+   "mode": "synthetic_historical_replay"
+  }
+ ]
+}
